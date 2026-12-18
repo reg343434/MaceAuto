@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "maceauto",
+  "version": "${version}",
+  "name": "Mace Auto Opener",
+  "description": "Автооткрытие зловещих хранилищ ключом + auto water clutch.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.maceauto.MaceAutoClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
